@@ -1,0 +1,24 @@
+[
+  { "id": "26000000", "name": "Knight", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/knight.png", "rarity": "Common", "type": "Troop" },
+  { "id": "26000001", "name": "Archers", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/archers.png", "rarity": "Common", "type": "Troop" },
+  { "id": "26000002", "name": "Goblins", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/goblins.png", "rarity": "Common", "type": "Troop" },
+  { "id": "28000000", "name": "Arrows", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/arrows.png", "rarity": "Common", "type": "Spell" },
+  { "id": "28000001", "name": "Fireball", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/fireball.png", "rarity": "Rare", "type": "Spell" },
+  { "id": "27000000", "name": "Cannon", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/cannon.png", "rarity": "Common", "type": "Building" },
+  { "id": "26000021", "name": "Mini P.E.K.K.A", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/mini-pekka.png", "rarity": "Rare", "type": "Troop" },
+  { "id": "26000032", "name": "Mega Minion", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/mega-minion.png", "rarity": "Rare", "type": "Troop" },
+  { "id": "26000042", "name": "Bandit", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/bandit.png", "rarity": "Legendary", "type": "Troop" },
+  { "id": "26000049", "name": "Magic Archer", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/magic-archer.png", "rarity": "Legendary", "type": "Troop" },
+  { "id": "26000035", "name": "Electro Wizard", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/electro-wizard.png", "rarity": "Legendary", "type": "Troop" },
+  { "id": "28000007", "name": "Poison", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/poison.png", "rarity": "Epic", "type": "Spell" },
+  { "id": "28000011", "name": "The Log", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/log.png", "rarity": "Legendary", "type": "Spell" },
+  { "id": "26000054", "name": "Royal Ghost", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/royal-ghost.png", "rarity": "Legendary", "type": "Troop" },
+  { "id": "27000012", "name": "Goblin Cage", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/goblin-cage.png", "rarity": "Rare", "type": "Building" },
+  { "id": "26000056", "name": "Fisherman", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/fisherman.png", "rarity": "Legendary", "type": "Troop" },
+  { "id": "28000018", "name": "Earthquake", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/earthquake.png", "rarity": "Rare", "type": "Spell" },
+  { "id": "26000064", "name": "Skeleton King", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/skeleton-king.png", "rarity": "Champion", "type": "Troop" },
+  { "id": "28000017", "name": "Barbarian Barrel", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/barbarian-barrel.png", "rarity": "Epic", "type": "Spell" },
+  { "id": "26000030", "name": "Ice Golem", "imageUrl": "https://royaleapi.github.io/cr-api-assets/cards-150/ice-golem.png", "rarity": "Rare", "type": "Troop" }
+]
+
+
